@@ -1,7 +1,7 @@
 Welcome to the lessons wiki!
 
 [SimpleMap](https://github.com/nekakoshi/lessons/wiki/SimpleMap)
-[SimpleMap: Articleモデルの作成(https://github.com/nekakoshi/lessons/wiki/SimpleMap:-Article%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90)
+[SimpleMap: Articleモデルの作成](https://github.com/nekakoshi/lessons/wiki/SimpleMap:-Article%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90)
 [SimpleMap: font awesomeの適応](https://github.com/nekakoshi/lessons/wiki/SimpleMap:-font-awesome%E3%81%AE%E9%81%A9%E5%BF%9C)
 [SimpleMap: GoogleMapの追加](https://github.com/nekakoshi/lessons/wiki/SimpleMap:-GoogleMap%E3%81%AE%E8%BF%BD%E5%8A%A0)
 [SimpleMap: i18nの適応](https://github.com/nekakoshi/lessons/wiki/SimpleMap:-GoogleMap%E3%81%AE%E8%BF%BD%E5%8A%A0)
