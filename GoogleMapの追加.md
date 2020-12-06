@@ -69,3 +69,56 @@ def index
   end
 end
 ```
+
+### viewの設定
+
+```
+# app/views/articles/index.html.erb
+
+  <div id="map" style='width: 100%; height: 500px;'></div>
+  <br>
+  <div class="row">
+    <%= form_for(Article.new, url: articles_path, method: :get,  class: "form-horizontal") do |f| %>
+      <div class="col-sm-3">
+        <%= f.select :distance, [['1km', 1], ['2km', 2], ['3km', 3], ['5km', 5], ['10km', 10], ['20km', 20]], { include_blank: false, selected: params[:distance] }, {name: 'distance',class: "form-control" } %>
+      </div>
+      <div class="col-sm-3"></div>
+      <div class="col-sm-4"></div>
+      <div class="col-sm-2">
+        <input type="submit" name="commit" value="検索する" class="btn btn-primary" data-disable-with="検索する" />
+      </div>
+    <% end %>
+  </div>
+
+[snip]
+
+<script src="//maps.google.com/maps/api/js?key=<%= ENV.fetch("GOOGLE_MAP_APIKEY") %>"></script>
+<script src="//cdn.rawgit.com/mahnunchik/markerclustererplus/master/dist/markerclusterer.min.js"></script>
+
+<script type="text/javascript">
+  handler = Gmaps.build('Google');
+  handler.buildMap({ provider: {}, internal: {id: 'map'}}, function(){
+    markers = handler.addMarkers(<%=raw @location_markers.to_json %>);
+    handler.bounds.extendWith(markers);
+    handler.fitMapToBounds();
+    handler.getMap().setZoom(13);
+  });
+</script>
+```
+
+### モデルの修正
+
+```
+# app/models/article.rb
+class Article < ApplicationRecord
+  acts_as_mappable default_units: :kms,
+    default_formula: :sphere,
+    distance_field_name: :distance,
+    lat_column_name: :latitude,
+    lng_column_name: :longitude
+
+  def location
+    [self.latitude, self.longitude]
+  end
+end
+```
