@@ -36,7 +36,7 @@ ID：1 が異なる可能性があります。
 $ open http://localhost:3000/articles/1
 ```
 
-<img width="1170" alt="image" src="https://github.com/nekakoshi/lessons/assets/18080622/9878ed32-32ed-4922-9105-f7603c9eb6bb">
+<img width="1176" alt="image" src="https://github.com/nekakoshi/lessons/assets/18080622/18d32ab2-f19e-433c-81f3-1cbb8e789dc5">
 
 ### 編集ページ
 
