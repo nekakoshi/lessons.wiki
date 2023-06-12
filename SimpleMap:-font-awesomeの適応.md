@@ -6,7 +6,7 @@
 gem 'font-awesome-rails'
 ```
 
-＃＃＃ scssに追加する
+### scssに追加する
 
 ```
 $ app/assets/stylesheets/application.scss
