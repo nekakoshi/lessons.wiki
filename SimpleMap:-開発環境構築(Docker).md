@@ -6,6 +6,7 @@
 
 以下の環境で実行しています。
 
+- OSX(Mac)
 - Docker
 - Rails 5.2.1
 - Ruby
