@@ -2,7 +2,7 @@
 
 RailsとGoogleMapsAPIを利用した地図サービスの作成手順を書いていきます。
 
-# 準備
+# 利用する技術
 
 - Rails5
 - Docker
