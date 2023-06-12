@@ -5,7 +5,7 @@ $ docker-compose run web rails g scaffold article title address:string latitude:
 $ docker-compose run web rake db:migrate
 ```
 
-作成時のディレクトリを表示する。
+Scafflod実行時に以下のようなファイルが作成されます。
 
 ```
 [+] Building 0.0s (0/0)
