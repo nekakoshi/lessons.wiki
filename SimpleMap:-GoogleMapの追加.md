@@ -10,6 +10,8 @@ gem "geokit-rails"
 gem 'dotenv-rails'
 ```
 
+https://developers.google.com/maps/premium/apikey/geocoding-apikey?hl=ja
+
 ```
 $ bundle install
 ```
