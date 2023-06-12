@@ -11,7 +11,6 @@
 - Rails 5.2.1
 - Ruby
 - MySQL
-- GoogleMapAPIKey(全体の部分記載する。)
 
 ## 手順
 
