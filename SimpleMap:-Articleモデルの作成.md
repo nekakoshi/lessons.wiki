@@ -6,8 +6,36 @@ $ rake db:migrate
 $ rails s
 ```
 
+
+アクセスすると以下のような画面が表示されます。
+
 ```
 $ open http://localhost:3000/articles
 ```
 
 <img width="1170" alt="image" src="https://github.com/nekakoshi/lessons/assets/18080622/190149fb-3991-4736-a17b-10510a0f35aa">
+
+
+```
+$ open http://localhost:3000/articles/new
+```
+
+<img width="1170" alt="image" src="https://github.com/nekakoshi/lessons/assets/18080622/ad27b191-76d2-4270-a2dd-d34d1381b25a">
+
+
+```
+$ open http://localhost:3000/articles/1
+```
+
+<img width="1170" alt="image" src="https://github.com/nekakoshi/lessons/assets/18080622/9878ed32-32ed-4922-9105-f7603c9eb6bb">
+
+
+```
+$ open http://localhost:3000/articles/1/edit
+```
+
+<img width="1183" alt="スクリーンショット 2023-06-12 23 06 14" src="https://github.com/nekakoshi/lessons/assets/18080622/4ad2ac2e-85c3-4c49-a3a4-85b51095acb8">
+
+
+
+http://localhost:3000/articles/2
