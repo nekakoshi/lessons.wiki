@@ -1,14 +1,19 @@
 
+## Gemfileに追加する
+
 ```
 # Gemfile
 gem 'font-awesome-rails'
 ```
+
+＃＃＃ scssに追加する
 
 ```
 $ app/assets/stylesheets/application.scss
 @import "font-awesome";
 ```
 
+### テンプレートに追加する
 
 テンプレートに [awesome icon](https://fontawesome.com/v4/icon/map-marker) を追加しましょう。
 
