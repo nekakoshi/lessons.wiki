@@ -1,11 +1,53 @@
 ArticleをScafflodを利用して作成します。
 
 ```
-$ rails g scaffold article title address:string latitude:float longitude:float
-$ rake db:migrate
-$ rails s
+$ docker-compose run web rails g scaffold article title address:string latitude:float longitude:float
+$ docker-compose run web rake db:migrate
 ```
 
+作成時のディレクトリを表示する。
+
+```
+[+] Building 0.0s (0/0)
+[+] Creating 1/0
+ ✔ Container rails-docker-db-1  Running                                                                                                                                                                0.0s
+[+] Building 0.0s (0/0)
+Running via Spring preloader in process 21
+      invoke  active_record
+      create    db/migrate/20230612141249_create_articles.rb
+      create    app/models/article.rb
+      invoke    test_unit
+      create      test/models/article_test.rb
+      create      test/fixtures/articles.yml
+      invoke  resource_route
+       route    resources :articles
+      invoke  scaffold_controller
+      create    app/controllers/articles_controller.rb
+      invoke    erb
+      create      app/views/articles
+      create      app/views/articles/index.html.erb
+      create      app/views/articles/edit.html.erb
+      create      app/views/articles/show.html.erb
+      create      app/views/articles/new.html.erb
+      create      app/views/articles/_form.html.erb
+      invoke    test_unit
+      create      test/controllers/articles_controller_test.rb
+      create      test/system/articles_test.rb
+      invoke    helper
+      create      app/helpers/articles_helper.rb
+      invoke      test_unit
+      invoke    jbuilder
+      create      app/views/articles/index.json.jbuilder
+      create      app/views/articles/show.json.jbuilder
+      create      app/views/articles/_article.json.jbuilder
+      invoke  assets
+      invoke    coffee
+      create      app/assets/javascripts/articles.coffee
+      invoke    scss
+      create      app/assets/stylesheets/articles.scss
+      invoke  scss
+   identical    app/assets/stylesheets/scaffolds.scss
+```
 
 アクセスすると以下のような画面が表示されます。
 CRUDが利用できることを確認します。
