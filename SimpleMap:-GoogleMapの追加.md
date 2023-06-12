@@ -124,3 +124,5 @@ class Article < ApplicationRecord
   end
 end
 ```
+
+<img width="817" alt="image" src="https://github.com/nekakoshi/lessons/assets/18080622/cf4a334b-e42e-4aa6-9a7f-3960d32fa423">
